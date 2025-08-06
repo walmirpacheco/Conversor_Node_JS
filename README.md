@@ -25,3 +25,6 @@
  - git add . </br>
  - git commit -m "Aqui você digita um novo comentário" </br>
  - git push origin aqui_você_escreve_o_nome_da_branch </br>
+ ### Abaixo o git junta o código: </br>
+ - git checkout main
+ - git merge aqui_você_escreve_o_nome_da_branch</br>
