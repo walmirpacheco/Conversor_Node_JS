@@ -22,4 +22,4 @@
 
  ## Criando uma nova <b>branch</b> para subir novos códigos e depois fazer uma fusão com a branch principal </br>
  - git checkout -b feature-hexadecimal </br>
- 
+ - git add . </br>
