@@ -21,5 +21,7 @@
  - git push -u origin main </br>
 
  ## Criando uma nova <b>branch</b> para subir novos códigos e depois fazer uma fusão com a branch principal </br>
- - git checkout -b feature-hexadecimal </br>
+ - git checkout -b nome_da_branch_nova </br>
  - git add . </br>
+ - git commit -m "Aqui você digita um novo comentário" </br>
+ - git push origin aqui_você_escreve_o_nome_da_branch </br>
