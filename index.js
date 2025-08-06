@@ -17,6 +17,18 @@ app.get("/to-binary/:decimal", (req, res) => {
     res.json({ decimal, binary });   // retorna a resposta como JSON
 });
 
-app.listen(port, () => {
-    console.log(`Servidor rodando na porta ${port}`);
+
+// novo endpoint para converter decimal para hexadecimal
+app.get("/to-hex/:decimal", (req, res) => {
+    const decimal = parseInt(req.params.decimal, 10);
+    if (isNaN(decimal)) {
+        return res.status(400).json({ error: "Invalid decimal number!" });
+    }
+    // converte para hexadecimal e deixa em maiúsculas
+    const hex = decimal.toString(16).toUpperCase();
+    res.json({ decimal, hex });
 });
+
+app.listen(port, () => {
+    console.log(`Server running on http://localhost:${port}`);
+})
